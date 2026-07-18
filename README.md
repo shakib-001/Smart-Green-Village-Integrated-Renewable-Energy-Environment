@@ -50,8 +50,6 @@ A **Computer Graphics (OpenGL/GLUT)** project that visualizes a smart village co
 |---|---|
 | ![Scene D Day](screenshots/scene-d-day.png) | ![Scene D Night](screenshots/scene-d-night.png) |
 
-> Replace the images above with your own captures — see **"Adding Screenshots"** below.
-
 ---
 
 ## 🎮 Controls
@@ -169,13 +167,3 @@ smart_village.exe
 **Alternative (no folder needed):** open your repo on GitHub → click into the README file → click **Edit (pencil icon)** → drag and drop an image directly into the text box. GitHub uploads it and auto-inserts a Markdown image link pointing to a hosted URL — you can copy that link and use it anywhere (issues, PRs, README).
 
 ---
-
-## 👤 Credits
-
-Developed by the group members listed above, as part of the **Computer Graphics** course (Section E) at **AIUB**.
-
----
-
-## 📄 License
-
-Add a license of your choice (e.g. MIT) if you want others to freely reuse this project.
